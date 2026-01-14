@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import { icon } from "./assets/icons";
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
 	const [theme, setTheme] = useState(localStorage.getItem("theme") || "dark");
@@ -28,6 +29,7 @@ function App() {
 			<div className="divider"></div>
 			<Footer onThemeChange={changeTheme} icon={{ themeIcon, github }} />
 			<Analytics />
+			<SpeedInsights />
 		</div>
 	);
 }
